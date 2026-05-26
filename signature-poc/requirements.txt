@@ -1,0 +1,38 @@
+# Core ML
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Storage - MinIO
+minio>=7.2.0
+
+# Dataset
+kaggle>=1.5.16
+requests>=2.31.0
+tqdm>=4.66.0
+
+# API / serving
+fastapi>=0.103.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+
+# Data management
+pandas>=2.0.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Utilities
+loguru>=0.7.0
+rich>=13.5.0
+click>=8.1.7
